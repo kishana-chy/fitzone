@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import Footer from "./Footer";
+import Footer from "./footer.jsx";
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
